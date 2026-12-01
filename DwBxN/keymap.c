@@ -95,6 +95,7 @@ const uint16_t PROGMEM combo10[] = { MT(MOD_LSFT, KC_N), MT(MOD_LCTL, KC_E), COM
 const uint16_t PROGMEM combo11[] = { MT(MOD_LSFT, KC_T), ALL_T(KC_G), COMBO_END};
 const uint16_t PROGMEM combo12[] = { ALL_T(KC_M), MT(MOD_LSFT, KC_N), COMBO_END};
 const uint16_t PROGMEM combo13[] = { LT(2, KC_BSPC), LT(4, KC_TAB), COMBO_END};
+const uint16_t PROGMEM combo14[] = { LT(5, KC_ENTER), LT(3, KC_SPACE), COMBO_END};
 
 combo_t key_combos[COMBO_COUNT] = {
     COMBO(combo0, TG(1)),
@@ -111,6 +112,7 @@ combo_t key_combos[COMBO_COUNT] = {
     COMBO(combo11, KC_LABK),
     COMBO(combo12, KC_RABK),
     COMBO(combo13, TG(6)),
+    COMBO(combo14, TG(2)),
 };
 
 uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
